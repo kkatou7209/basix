@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Basix.String/Basix.String.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Basix.String.Tests/Basix.String.Tests.csproj" />
+  </Folder>
+</Solution>
